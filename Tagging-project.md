@@ -1,4 +1,6 @@
-The following icons are in need of tagging.
+These are all icons in need of tagging for [PokéSprite](https://github.com/msikma/pokesprite).
+
+Most icons were tagged automatically using similarity detection, so all of the items here are new icons (or ones that detection failed for).
 
 Feel free to edit this page (anyone can edit as long as they're logged in) and add the correct *icon name* and if possible a *suggested group*. If you're not sure about the group, you can leave it empty. Ignore the icons that are black squares, those seem to be filler icons.
 
