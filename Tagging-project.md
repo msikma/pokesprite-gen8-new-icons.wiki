@@ -25,8 +25,8 @@ Thanks for any help! I'll credit everybody who helped out in the new release! If
 | ![item_0736.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0736.png) | `item_0736` | ss-ticket | key-item |
 | ![item_0761.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0761.png) | `item_0761` | steelixite | mega-stone |
 | ![item_0770.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0770.png) | `item_0770` | beedrillite | mega-stone |
-| ![item_0821.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0821.png) | `item_0821` | - | - |
-| ![item_0833.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0833.png) | `item_0833` | - | - |
+| ![item_0821.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0821.png) | `item_0821` | dragonium-z--bag | z-crystals |
+| ![item_0833.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0833.png) | `item_0833` | eevium-z--bag | z-crystals |
 | ![item_0861.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0861.png) | `item_0861` | - | - |
 | ![item_0862.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0862.png) | `item_0862` | - | - |
 | ![item_0863.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0863.png) | `item_0863` | - | - |
@@ -34,9 +34,9 @@ Thanks for any help! I'll credit everybody who helped out in the new release! If
 | ![item_0865.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0865.png) | `item_0865` | - | - |
 | ![item_0866.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0866.png) | `item_0866` | - | - |
 | ![item_0903.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0903.png) | `item_0903` | - | - |
-| ![item_0914.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0914.png) | `item_0914` | - | - |
-| ![item_0918.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0918.png) | `item_0918` | - | - |
-| ![item_0919.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0919.png) | `item_0919` | - | - |
+| ![item_0914.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0914.png) | `item_0914` | grass | memory |
+| ![item_0918.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0918.png) | `item_0918` | dragon | memory |
+| ![item_0919.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0919.png) | `item_0919` | dark | memory |
 | ![item_1074.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1074.png) | `item_1074` | - | - |
 | ![item_1075.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1075.png) | `item_1075` | - | - |
 | ![item_1076.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1076.png) | `item_1076` | - | - |
