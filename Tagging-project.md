@@ -10,7 +10,7 @@ Thanks for any help! I'll credit everybody who helped out in the new release! If
 
 | Icon |Filename | Icon name | Suggested group |
 |:-----|:--------|:----------|:----------------|
-| ![master.png](https://github.com/msikma/pokesprite/blob/master/icons/ball/master.png) | _`master.png`_ | _master ball (example)_ | _[ball (example)](https://github.com/msikma/pokesprite/tree/master/icons/ball)_ |
+| ![master.png](https://github.com/msikma/pokesprite/blob/master/icons/ball/master.png) | _`master.png`_ | _master (example)_ | _[ball (example)](https://github.com/msikma/pokesprite/tree/master/icons/ball)_ |
 | ![item_0062.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0062.png) | `item_0062` | x-sp-def | battle-item |
 | ![item_0121.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0121.png) | `item_0121` | - | - |
 | ![item_0122.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0122.png) | `item_0122` | - | - |
