@@ -21,10 +21,10 @@ Thanks for any help! I'll credit everybody who helped out in the new release! If
 | ![item_0127.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0127.png) | `item_0127` | - | - |
 | ![item_0128.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0128.png) | `item_0128` | - | - |
 | ![item_0703.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0703.png) | `item_0703` | - | - |
-| ![item_0715.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0715.png) | `item_0715` | - | - |
-| ![item_0736.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0736.png) | `item_0736` | - | - |
-| ![item_0761.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0761.png) | `item_0761` | - | - |
-| ![item_0770.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0770.png) | `item_0770` | - | - |
+| ![item_0715.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0715.png) | `item_0715` | fairy | gem |
+| ![item_0736.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0736.png) | `item_0736` | ss-ticket | key-item |
+| ![item_0761.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0761.png) | `item_0761` | steelixite | mega-stone |
+| ![item_0770.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0770.png) | `item_0770` | beedrillite | mega-stone |
 | ![item_0821.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0821.png) | `item_0821` | - | - |
 | ![item_0833.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0833.png) | `item_0833` | - | - |
 | ![item_0861.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0861.png) | `item_0861` | - | - |
