@@ -105,12 +105,12 @@ Thanks for any help! I'll credit everybody who helped out in the new release! If
 | ![item_1193.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1193.png) | `item_1193` | rock | tr |
 | ![item_1196.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1196.png) | `item_1196` | fly | tr |
 | ![item_1220.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1220.png) | `item_1220` | fairy | tr |
-| ![item_1231.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1231.png) | `item_1231` | attack | mint |
-| ![item_1235.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1235.png) | `item_1235` | defense | mint |
-| ![item_1239.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1239.png) | `item_1239` | special-attack | mint |
-| ![item_1243.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1243.png) | `item_1243` | special-defense | mint |
-| ![item_1247.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1247.png) | `item_1247` | speed | mint |
-| ![item_1251.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1251.png) | `item_1251` | neutral | mint |
+| ![item_1231.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1231.png) | `item_1231` | attack (lonely, adamant, naughty, brave) | mint |
+| ![item_1235.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1235.png) | `item_1235` | defense (bold, impish, lax, relaxed) | mint |
+| ![item_1239.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1239.png) | `item_1239` | special-attack (modest, mild, rash, quiet) | mint |
+| ![item_1243.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1243.png) | `item_1243` | special-defense (calm, gentle, careful, sassy) | mint |
+| ![item_1247.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1247.png) | `item_1247` | speed (timid, hasty, jolly, naive) | mint |
+| ![item_1251.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1251.png) | `item_1251` | neutral (serious, quirky, hardy, docile, bashful) | mint |
 | ![item_1252.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1252.png) | `item_1252` | wishing-piece | other-item |
 | ![item_1253.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1253.png) | `item_1253` | cracked-pot | evo-item |
 | ![item_1254.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_1254.png) | `item_1254` | chipped-pot | evo-item |
