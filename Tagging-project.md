@@ -33,7 +33,7 @@ Thanks for any help! I'll credit everybody who helped out in the new release! If
 | ![item_0864.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0864.png) | `item_0864` | - | - |
 | ![item_0865.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0865.png) | `item_0865` | - | - |
 | ![item_0866.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0866.png) | `item_0866` | - | - |
-| ![item_0903.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0903.png) | `item_0903` | - | - |
+| ![item_0903.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0903.png) | `item_0903` | pewter-crunchies | medicine |
 | ![item_0914.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0914.png) | `item_0914` | grass | memory |
 | ![item_0918.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0918.png) | `item_0918` | dragon | memory |
 | ![item_0919.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown/item_0919.png) | `item_0919` | dark | memory |
