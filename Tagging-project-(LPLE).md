@@ -44,8 +44,8 @@ Thanks for any help! I'll credit everybody who helped out in the new release! If
 | ![item_0891.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0891.png) | `item_0891` | silver-leaf | partner-gift |
 | ![item_0892.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0892.png) | `item_0892` | polished-bud-ball | partner-gift |
 | ![item_0893.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0893.png) | `item_0893` | tropical-shell | partner-gift |
-| ![item_0894.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0894.png) | `item_0894` | leaf-letter-eevee | partner-gift |
-| ![item_0895.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0895.png) | `item_0895` | leaf-letter-pikachu | partner-gift |
+| ![item_0894.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0894.png) | `item_0894` | leaf-letter-pikachu | partner-gift |
+| ![item_0895.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0895.png) | `item_0895` | leaf-letter-eevee | partner-gift |
 | ![item_0896.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0896.png) | `item_0896` | small-bouquet | partner-gift |
 | ![item_0900.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0900.png) | `item_0900` | lure | other-item |
 | ![item_0901.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0901.png) | `item_0901` | super-lure | other-item |
