@@ -63,13 +63,13 @@ Thanks for any help! I'll credit everybody who helped out in the new release! If
 | ![item_0975.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0975.png) | `item_0975` | smart-xl | av-candy |
 | ![item_0976.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0976.png) | `item_0976` | courage-xl | av-candy |
 | ![item_0977.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0977.png) | `item_0977` | quick-xl | av-candy |
-| ![item_0978.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0978.png) | `item_0978` | - | - |
-| ![item_0979.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0979.png) | `item_0979` | - | - |
-| ![item_0980.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0980.png) | `item_0980` | - | - |
-| ![item_0981.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0981.png) | `item_0981` | - | - |
-| ![item_0982.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0982.png) | `item_0982` | - | - |
-| ![item_0983.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0983.png) | `item_0983` | - | - |
-| ![item_0984.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0984.png) | `item_0984` | - | - |
-| ![item_0985.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0985.png) | `item_0985` | - | - |
-| ![item_0986.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0986.png) | `item_0986` | - | - |
-| ![item_0987.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0987.png) | `item_0987` | - | - |
+| ![item_0978.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0978.png) | `item_0978` | green (bulbasaur, caterpie, scyther) | poke-candy |
+| ![item_0979.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0979.png) | `item_0979` | red (charmander, growlithe, krabby, magikarp, magmar, moltres, paras, porygon, voltorb, vulpix) | poke-candy |
+| ![item_0980.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0980.png) | `item_0980` | blue (articuno, dratini, horsea, lapras, oddish, omanyte, poliwag, shellder, squirtle, tangela, tentacool) | poke-candy |
+| ![item_0981.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0981.png) | `item_0981` | brown (cubone, diglett, doduo, eevee, farfetchd, hitmonchan, hitmonlee, kabuto, kangaskhan, pidgey, pinsir, spearow, tauros, weedle) | poke-candy |
+| ![item_0982.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0982.png) | `item_0982` | purple (ekans gastly, grimer, jynx, koffing, mewtwo, nidoran-m, rattata, venonat, zubat) | poke-candy |
+| ![item_0983.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0983.png) | `item_0983` | yellow (abra, bellsprout, drowzee, electabuzz, mankey, meowth, pikachu, ponyta, psyduck, sandshrew, staryu, zapdos) | poke-candy |
+| ![item_0984.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0984.png) | `item_0984` | pink (chansey, clefairy, ditto, exeggcute, jigglypuff, lickitung, mew, mr-mime, slowpoke) | poke-candy |
+| ![item_0985.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0985.png) | `item_0985` | gray (geodude, machop, magnemite, meltan, onix, rhyhorn) | poke-candy |
+| ![item_0986.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0986.png) | `item_0986` | white (light-gray, aerodactyl, goldeen, nidoran-f, seel) | poke-candy |
+| ![item_0987.png](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/unknown-lple/item_0987.png) | `item_0987` | black (snorlax) | poke-candy |
