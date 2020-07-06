@@ -1,3 +1,5 @@
+Note: see https://github.com/msikma/pokesprite/issues/76
+
 | Regular | Shiny |
 |:--------|:------|
 | ![img](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/gen8-dlc/pokemon/regular/poke_icon_0003_00f_n_g.png) | ![img](https://github.com/msikma/pokesprite-gen8-new-icons/blob/master/gen8-dlc/pokemon/shiny/poke_icon_0003_00f_n_g.png) |
